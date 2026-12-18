@@ -35,7 +35,7 @@ async function getToken() {
   a.addAction("Save");
   a.addCancelAction("Cancel");
   if ((await a.present()) === -1) return null;
-  const t = a.textFieldValue(0).trim();
+  const t = a.textFieldValue(0).replace(/\s+/g, "");
   if (t) Keychain.set(KEYCHAIN_KEY, t);
   return t || null;
 }
@@ -61,6 +61,20 @@ async function loadBrief() {
         return { data, stale: false };
       }
       if (status === 401 || status === 404) {
+        // Run from the app: offer to replace a bad token, then try again.
+        if (!config.runsInWidget) {
+          const a = new Alert();
+          a.title = `GitHub said ${status}`;
+          a.message = status === 401
+            ? "The saved token was rejected (mistyped, expired or deleted). Paste a new one?"
+            : "The token works but can't see the repo. Give it Contents: Read-only on " + GITHUB_REPO + ". Paste a new one?";
+          a.addAction("Replace token");
+          a.addCancelAction("Cancel");
+          if ((await a.present()) === 0) {
+            Keychain.remove(KEYCHAIN_KEY);
+            return loadBrief();
+          }
+        }
         if (fm.fileExists(cachePath)) {
           return { data: JSON.parse(fm.readString(cachePath)), stale: true, error: "Token can't read the repo" };
         }
