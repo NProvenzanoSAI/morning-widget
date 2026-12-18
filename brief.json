@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-18T06:00:00-05:00",
+  "date_label": "Friday, Dec 18",
+  "calendar": [
+    {"start": "9:00 AM", "end": "10:00 AM", "title": "Focus Time"},
+    {"start": "11:00 AM", "end": "12:00 PM", "title": "Cadence Pulse Check: C&C"},
+    {"start": "12:00 PM", "end": "12:45 PM", "title": "Lindsey / Nicholas"},
+    {"start": "12:45 PM", "end": "1:45 PM", "title": "Lunch"},
+    {"start": "2:00 PM", "end": "2:45 PM", "title": "Leo Pickup"}
+  ],
+  "emails": [
+    {"from": "Rachel Mohr (Elevation3D)", "subject": "EAC form signature", "why": "Signature due today, end of day", "url": "https://mail.google.com/mail/?authuser=nicholas@schoolai.com#all/thread-f:1884867086996092287"},
+    {"from": "Lindy Hockenbary", "subject": "Re: FETC", "why": "Asks when you need her session title", "url": "https://mail.google.com/mail/?authuser=nicholas@schoolai.com#all/thread-a:r-4264733050618046621"},
+    {"from": "Stevie Frank", "subject": "Re: Proposed Work", "why": "Sent booth presenting windows to slot", "url": "https://mail.google.com/mail/?authuser=nicholas@schoolai.com#all/thread-f:1884848574034894315"}
+  ],
+  "slack": []
+}
