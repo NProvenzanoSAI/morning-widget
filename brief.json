@@ -1,10 +1,17 @@
 {
-  "generated_at": "2026-12-30T05:45:00-05:00",
-  "date_label": "Wednesday, Dec 30",
+  "generated_at": "2027-01-01T05:45:00-05:00",
+  "date_label": "Friday, Jan 1",
   "calendar": [
     {"start": "9:00 AM", "end": "10:00 AM", "title": "Focus Time"},
-    {"start": "12:00 PM", "end": "1:00 PM", "title": "Lunch"}
+    {"start": "11:00 AM", "end": "12:00 PM", "title": "Cadence Pulse Check: C&C"},
+    {"start": "12:00 PM", "end": "1:00 PM", "title": "Lunch"},
+    {"start": "3:00 PM", "end": "3:45 PM", "title": "Lindsey / Nicholas"}
   ],
-  "emails": [],
-  "slack": []
+  "emails": [
+    {"from": "Stevie Frank", "subject": "Re: Proposed Work", "why": "Signed contract; waiting on SOW from you", "url": "https://mail.google.com/mail/?authuser=nicholas@schoolai.com#all/thread-f:1884848574034894315"},
+    {"from": "Lindy Hockenbary", "subject": "Re: FETC", "why": "Asks if you have a SOW", "url": "https://mail.google.com/mail/?authuser=nicholas@schoolai.com#all/thread-a:r-4264733050618046621"}
+  ],
+  "slack": [
+    {"from": "Lindsey Petlak", "where": "DM", "text": "Sent a Ramp transaction link Wednesday night", "url": ""}
+  ]
 }
